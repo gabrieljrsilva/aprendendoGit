@@ -1,0 +1,5 @@
+testando o git adicionando algumas linhas no arquivo txt
+
+testei o comando lorem, mas vi que não funciona no bloco de notas.
+
+adicionei somente três linhas e salvei o arquivo.
