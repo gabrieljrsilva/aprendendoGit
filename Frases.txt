@@ -1,0 +1,5 @@
+Frases de teste para o Git 
+
+Para começar a utilizar o git crie uma pasta onde o arquivo ficará salvo, abre o cmd para indicar o caminho da pasta.
+Quando tiver todo o caminho da pasta digite o comando: git init.
+Isso fará com que você inicie um repositório dentro desta pasta.
